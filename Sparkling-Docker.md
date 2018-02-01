@@ -1,4 +1,3 @@
-# sparkling-docker
 This project combines multiple technologies, running in separate containers, and represents how easily distributed system can be built and run with Docker. It covers Apache HTTPD access logs processing with Flume, Hadoop and Spark Streaming.
 
 
